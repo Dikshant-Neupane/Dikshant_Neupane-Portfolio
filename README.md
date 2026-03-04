@@ -1,4 +1,4 @@
-# Dikshant Neupane — Immersive 3D Portfolio
+# Dikshant Neupane — Portfolio
 
 A navigable Three.js universe where six procedurally textured planets represent portfolio sections. Built with **React 18**, **@react-three/fiber**, and **Zustand**.
 
